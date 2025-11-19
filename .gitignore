@@ -1,0 +1,9 @@
+config.ini
+
+myenv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+myfile.py
